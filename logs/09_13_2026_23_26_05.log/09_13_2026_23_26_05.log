@@ -1,0 +1,17 @@
+[2026-09-13 23:26:31,961] 28 root - INFO - Starting the data ingestion process
+[2026-09-13 23:26:32,962] 31 root - INFO - Loading the csv dataset
+[2026-09-13 23:26:39,614] 37 root - INFO - Train test split initiated
+[2026-09-13 23:26:46,353] 42 root - INFO - Ingestion of data is completed 
+[2026-09-13 23:26:46,379] 98 root - INFO - Reading train and test datasets
+[2026-09-13 23:26:47,343] 111 root - INFO - Removing CustomerID column
+[2026-09-13 23:26:47,345] 127 root - INFO - Removing rows containing missing values
+[2026-09-13 23:26:47,484] 26 root - INFO - Starting the IQR based outlier handling
+[2026-09-13 23:26:47,774] 57 root - INFO - IQR based outlier hanling completed
+[2026-09-13 23:26:47,781] 169 root - INFO - Obtaining preprocessor object
+[2026-09-13 23:26:47,782] 81 root - INFO - Numerical columns: ['Age', 'Tenure', 'Usage Frequency', 'Support Calls', 'Payment Delay', 'Total Spend', 'Last Interaction']
+[2026-09-13 23:26:47,782] 82 root - INFO - Categorical columns: ['Gender', 'Subscription Type', 'Contract Length']
+[2026-09-13 23:26:47,782] 90 root - INFO - OneHotEncoder transformer created
+[2026-09-13 23:26:47,782] 173 root - INFO - Fitting the encoder on training data
+[2026-09-13 23:26:48,557] 177 root - INFO - Transforming test data
+[2026-09-13 23:26:48,644] 180 root - INFO - Applying StandardScaler
+[2026-09-13 23:26:49,142] 187 root - INFO - Saving preprocessing artifacts

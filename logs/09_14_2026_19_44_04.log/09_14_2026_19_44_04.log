@@ -1,0 +1,22 @@
+[2026-09-14 19:44:04,745] 19 root - INFO - Initializing Model Explainer
+[2026-09-14 19:44:06,393] 22 root - INFO - Trained model loaded successfully
+[2026-09-14 19:44:06,396] 29 root - INFO - Encoder and scaler loaded successfully
+[2026-09-14 19:44:06,396] 30 root - INFO - Encoder Transformer loaded successfully
+[2026-09-14 19:44:06,401] 33 root - INFO - IQR bound loaded successfully
+[2026-09-14 19:44:06,402] 36 root - INFO - SHAP background data loaded successfully
+[2026-09-14 19:44:06,403] 155 root - INFO - Model Explainer initialized successfully
+[2026-09-14 19:44:07,544] 251 root - INFO - Starting customer input preprocessing
+[2026-09-14 19:44:07,711] 339 root - INFO - Customer input preprocessing completed successfully
+[2026-09-14 19:44:07,815] 251 root - INFO - Starting customer input preprocessing
+[2026-09-14 19:44:07,928] 339 root - INFO - Customer input preprocessing completed successfully
+[2026-09-14 19:44:08,153] 370 root - INFO - Prediciton generated: Churn
+[2026-09-14 19:44:08,156] 378 root - INFO - Generating SHAP values
+[2026-09-14 19:44:13,353] 378 root - INFO - Generating SHAP values
+[2026-09-14 19:44:18,126] 548 root - INFO - Starting complete model explanation
+[2026-09-14 19:44:18,126] 251 root - INFO - Starting customer input preprocessing
+[2026-09-14 19:44:18,159] 339 root - INFO - Customer input preprocessing completed successfully
+[2026-09-14 19:44:18,206] 370 root - INFO - Prediciton generated: Churn
+[2026-09-14 19:44:18,206] 251 root - INFO - Starting customer input preprocessing
+[2026-09-14 19:44:18,237] 339 root - INFO - Customer input preprocessing completed successfully
+[2026-09-14 19:44:18,237] 378 root - INFO - Generating SHAP values
+[2026-09-14 19:44:22,815] 620 root - INFO - Model explanation generated successfully

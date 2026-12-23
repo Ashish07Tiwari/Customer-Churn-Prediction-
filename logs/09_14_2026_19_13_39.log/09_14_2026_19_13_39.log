@@ -1,0 +1,8 @@
+[2026-09-14 19:13:40,390] 19 root - INFO - Initializing Model Explainer
+[2026-09-14 19:13:41,894] 22 root - INFO - Trained model loaded successfully
+[2026-09-14 19:13:41,898] 25 root - INFO - Encoder Transformer loaded successfully
+[2026-09-14 19:13:41,899] 28 root - INFO - IQR bound loaded successfully
+[2026-09-14 19:13:41,901] 31 root - INFO - SHAP background data loaded successfully
+[2026-09-14 19:13:41,902] 150 root - INFO - Model Explainer initialized successfully
+[2026-09-14 19:13:41,902] 395 root - INFO - Starting complete model explanation
+[2026-09-14 19:13:41,902] 157 root - INFO - Starting customer input preprocessing

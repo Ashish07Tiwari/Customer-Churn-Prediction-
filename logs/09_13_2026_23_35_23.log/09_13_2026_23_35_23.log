@@ -1,0 +1,26 @@
+[2026-09-13 23:35:31,165] 28 root - INFO - Starting the data ingestion process
+[2026-09-13 23:35:32,351] 31 root - INFO - Loading the csv dataset
+[2026-09-13 23:35:38,727] 37 root - INFO - Train test split initiated
+[2026-09-13 23:35:45,238] 42 root - INFO - Ingestion of data is completed 
+[2026-09-13 23:35:45,266] 98 root - INFO - Reading train and test datasets
+[2026-09-13 23:35:46,477] 111 root - INFO - Removing CustomerID column
+[2026-09-13 23:35:46,483] 127 root - INFO - Removing rows containing missing values
+[2026-09-13 23:35:46,639] 26 root - INFO - Starting the IQR based outlier handling
+[2026-09-13 23:35:46,926] 57 root - INFO - IQR based outlier hanling completed
+[2026-09-13 23:35:46,932] 169 root - INFO - Obtaining preprocessor object
+[2026-09-13 23:35:46,932] 81 root - INFO - Numerical columns: ['Age', 'Tenure', 'Usage Frequency', 'Support Calls', 'Payment Delay', 'Total Spend', 'Last Interaction']
+[2026-09-13 23:35:46,933] 82 root - INFO - Categorical columns: ['Gender', 'Subscription Type', 'Contract Length']
+[2026-09-13 23:35:46,933] 90 root - INFO - OneHotEncoder transformer created
+[2026-09-13 23:35:46,933] 173 root - INFO - Fitting the encoder on training data
+[2026-09-13 23:35:47,911] 177 root - INFO - Transforming test data
+[2026-09-13 23:35:48,029] 180 root - INFO - Applying StandardScaler
+[2026-09-13 23:35:48,687] 187 root - INFO - Saving preprocessing artifacts
+[2026-09-13 23:35:48,772] 22 root - INFO - Starting Random Forest Model Training
+[2026-09-13 23:35:48,773] 29 root - INFO - X_train shape : (404164, 15)
+[2026-09-13 23:35:48,773] 30 root - INFO - X_test shape: (101042, 15)
+[2026-09-13 23:35:48,773] 34 root - INFO - Random Forest model created successfully
+[2026-09-13 23:38:40,191] 37 root - INFO - Random Forest model trained successfully
+[2026-09-13 23:39:10,608] 48 root - INFO - Accuracy: 0.9339
+[2026-09-13 23:39:10,608] 49 root - INFO - Precision: 0.8959
+[2026-09-13 23:39:10,608] 50 root - INFO - Recall: 0.9967
+[2026-09-13 23:39:10,609] 51 root - INFO - F1 Score: 0.9436

@@ -1,0 +1,27 @@
+[2026-09-13 23:41:09,811] 28 root - INFO - Starting the data ingestion process
+[2026-09-13 23:41:10,859] 31 root - INFO - Loading the csv dataset
+[2026-09-13 23:41:19,587] 37 root - INFO - Train test split initiated
+[2026-09-13 23:41:30,634] 42 root - INFO - Ingestion of data is completed 
+[2026-09-13 23:41:30,666] 98 root - INFO - Reading train and test datasets
+[2026-09-13 23:41:32,012] 111 root - INFO - Removing CustomerID column
+[2026-09-13 23:41:32,015] 127 root - INFO - Removing rows containing missing values
+[2026-09-13 23:41:32,199] 26 root - INFO - Starting the IQR based outlier handling
+[2026-09-13 23:41:32,511] 57 root - INFO - IQR based outlier hanling completed
+[2026-09-13 23:41:32,519] 169 root - INFO - Obtaining preprocessor object
+[2026-09-13 23:41:32,519] 81 root - INFO - Numerical columns: ['Age', 'Tenure', 'Usage Frequency', 'Support Calls', 'Payment Delay', 'Total Spend', 'Last Interaction']
+[2026-09-13 23:41:32,519] 82 root - INFO - Categorical columns: ['Gender', 'Subscription Type', 'Contract Length']
+[2026-09-13 23:41:32,519] 90 root - INFO - OneHotEncoder transformer created
+[2026-09-13 23:41:32,519] 173 root - INFO - Fitting the encoder on training data
+[2026-09-13 23:41:33,168] 177 root - INFO - Transforming test data
+[2026-09-13 23:41:33,294] 180 root - INFO - Applying StandardScaler
+[2026-09-13 23:41:33,889] 187 root - INFO - Saving preprocessing artifacts
+[2026-09-13 23:41:33,966] 22 root - INFO - Starting Random Forest Model Training
+[2026-09-13 23:41:33,967] 29 root - INFO - X_train shape : (404164, 15)
+[2026-09-13 23:41:33,967] 30 root - INFO - X_test shape: (101042, 15)
+[2026-09-13 23:41:33,967] 34 root - INFO - Random Forest model created successfully
+[2026-09-13 23:45:42,230] 37 root - INFO - Random Forest model trained successfully
+[2026-09-13 23:46:33,728] 48 root - INFO - Accuracy: 0.9337
+[2026-09-13 23:46:33,728] 49 root - INFO - Precision: 0.8959
+[2026-09-13 23:46:33,728] 50 root - INFO - Recall: 0.9962
+[2026-09-13 23:46:33,728] 51 root - INFO - F1 Score: 0.9434
+[2026-09-13 23:46:35,996] 57 root - INFO - Random Forest model saved successfully

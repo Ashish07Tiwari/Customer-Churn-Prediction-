@@ -1,0 +1,30 @@
+[2026-09-21 10:16:17,959] 33 root - INFO - Starting prediction pipeline
+[2026-09-21 10:16:19,913] 113 root - INFO - Applying categorical encoding
+[2026-09-21 10:16:20,063] 124 root - INFO - Applying StandardScaler
+[2026-09-21 10:16:20,067] 135 root - INFO - Making model prediction
+[2026-09-21 10:16:20,102] 156 root - INFO - Prediction completed successfully
+[2026-09-21 10:18:21,218] 33 root - INFO - Starting prediction pipeline
+[2026-09-21 10:18:22,652] 113 root - INFO - Applying categorical encoding
+[2026-09-21 10:18:22,666] 124 root - INFO - Applying StandardScaler
+[2026-09-21 10:18:22,670] 135 root - INFO - Making model prediction
+[2026-09-21 10:18:22,705] 156 root - INFO - Prediction completed successfully
+[2026-09-21 10:25:29,991] 33 root - INFO - Starting prediction pipeline
+[2026-09-21 10:25:31,639] 113 root - INFO - Applying categorical encoding
+[2026-09-21 10:25:31,657] 124 root - INFO - Applying StandardScaler
+[2026-09-21 10:25:31,661] 135 root - INFO - Making model prediction
+[2026-09-21 10:25:31,694] 156 root - INFO - Prediction completed successfully
+[2026-09-21 10:25:31,796] 19 root - INFO - Initializing Model Explainer
+[2026-09-21 10:25:34,214] 22 root - INFO - Trained model loaded successfully
+[2026-09-21 10:25:34,217] 29 root - INFO - Encoder and scaler loaded successfully
+[2026-09-21 10:25:34,217] 30 root - INFO - Encoder Transformer loaded successfully
+[2026-09-21 10:25:34,219] 33 root - INFO - IQR bound loaded successfully
+[2026-09-21 10:25:34,255] 36 root - INFO - SHAP background data loaded successfully
+[2026-09-21 10:25:34,255] 155 root - INFO - Model Explainer initialized successfully
+[2026-09-21 10:25:34,257] 459 root - INFO - Starting complete model explanation
+[2026-09-21 10:25:34,258] 162 root - INFO - Starting customer input preprocessing
+[2026-09-21 10:25:34,297] 250 root - INFO - Customer input preprocessing completed successfully
+[2026-09-21 10:25:34,390] 281 root - INFO - Prediciton generated: Churn
+[2026-09-21 10:25:34,391] 162 root - INFO - Starting customer input preprocessing
+[2026-09-21 10:25:34,432] 250 root - INFO - Customer input preprocessing completed successfully
+[2026-09-21 10:25:34,433] 289 root - INFO - Generating SHAP values
+[2026-09-21 10:25:38,763] 531 root - INFO - Model explanation generated successfully

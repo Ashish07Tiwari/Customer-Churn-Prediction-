@@ -1,0 +1,22 @@
+[2026-09-13 23:29:17,567] 28 root - INFO - Starting the data ingestion process
+[2026-09-13 23:29:18,457] 31 root - INFO - Loading the csv dataset
+[2026-09-13 23:29:24,532] 37 root - INFO - Train test split initiated
+[2026-09-13 23:29:30,778] 42 root - INFO - Ingestion of data is completed 
+[2026-09-13 23:29:30,800] 98 root - INFO - Reading train and test datasets
+[2026-09-13 23:29:31,782] 111 root - INFO - Removing CustomerID column
+[2026-09-13 23:29:31,784] 127 root - INFO - Removing rows containing missing values
+[2026-09-13 23:29:31,918] 26 root - INFO - Starting the IQR based outlier handling
+[2026-09-13 23:29:32,164] 57 root - INFO - IQR based outlier hanling completed
+[2026-09-13 23:29:32,171] 169 root - INFO - Obtaining preprocessor object
+[2026-09-13 23:29:32,172] 81 root - INFO - Numerical columns: ['Age', 'Tenure', 'Usage Frequency', 'Support Calls', 'Payment Delay', 'Total Spend', 'Last Interaction']
+[2026-09-13 23:29:32,172] 82 root - INFO - Categorical columns: ['Gender', 'Subscription Type', 'Contract Length']
+[2026-09-13 23:29:32,172] 90 root - INFO - OneHotEncoder transformer created
+[2026-09-13 23:29:32,172] 173 root - INFO - Fitting the encoder on training data
+[2026-09-13 23:29:32,661] 177 root - INFO - Transforming test data
+[2026-09-13 23:29:32,745] 180 root - INFO - Applying StandardScaler
+[2026-09-13 23:29:33,152] 187 root - INFO - Saving preprocessing artifacts
+[2026-09-13 23:29:33,204] 22 root - INFO - Starting Random Forest Model Training
+[2026-09-13 23:29:33,205] 29 root - INFO - X_train shape : (404164, 15)
+[2026-09-13 23:29:33,205] 30 root - INFO - X_test shape: (101042, 15)
+[2026-09-13 23:29:33,206] 34 root - INFO - Random Forest model created successfully
+[2026-09-13 23:31:53,870] 37 root - INFO - Random Forest model trained successfully

@@ -1,0 +1,20 @@
+[2026-12-23 19:49:19,696] 33 root - INFO - Starting prediction pipeline
+[2026-12-23 19:49:21,547] 113 root - INFO - Applying categorical encoding
+[2026-12-23 19:49:22,245] 124 root - INFO - Applying StandardScaler
+[2026-12-23 19:49:22,249] 135 root - INFO - Making model prediction
+[2026-12-23 19:49:22,291] 156 root - INFO - Prediction completed successfully
+[2026-12-23 19:49:22,380] 19 root - INFO - Initializing Model Explainer
+[2026-12-23 19:49:24,044] 22 root - INFO - Trained model loaded successfully
+[2026-12-23 19:49:24,046] 29 root - INFO - Encoder and scaler loaded successfully
+[2026-12-23 19:49:24,047] 30 root - INFO - Encoder Transformer loaded successfully
+[2026-12-23 19:49:24,048] 33 root - INFO - IQR bound loaded successfully
+[2026-12-23 19:49:24,075] 36 root - INFO - SHAP background data loaded successfully
+[2026-12-23 19:49:24,075] 155 root - INFO - Model Explainer initialized successfully
+[2026-12-23 19:49:24,077] 459 root - INFO - Starting complete model explanation
+[2026-12-23 19:49:24,077] 162 root - INFO - Starting customer input preprocessing
+[2026-12-23 19:49:24,108] 250 root - INFO - Customer input preprocessing completed successfully
+[2026-12-23 19:49:24,188] 281 root - INFO - Prediciton generated: Churn
+[2026-12-23 19:49:24,188] 162 root - INFO - Starting customer input preprocessing
+[2026-12-23 19:49:24,217] 250 root - INFO - Customer input preprocessing completed successfully
+[2026-12-23 19:49:24,217] 289 root - INFO - Generating SHAP values
+[2026-12-23 19:49:28,783] 531 root - INFO - Model explanation generated successfully
