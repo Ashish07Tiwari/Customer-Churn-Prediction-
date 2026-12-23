@@ -1,0 +1,10 @@
+pandas
+numpy
+seaborn
+matplot
+scikit-learn
+fastapi
+pydantic
+xgboost
+shap
+streamlit
