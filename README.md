@@ -185,7 +185,7 @@ SHAP values explain the behaviour of the trained model. They do not establish th
 
 Enter customer information such as age, tenure, usage frequency, support calls, payment delay, subscription type, contract length, total spend, and last interaction.
 
-![Customer information input form](screenshots/01-customer-input-form.webp)
+![Customer information input form](01-customer-input-form.webp)
 
 ### 2. Churn Prediction Result
 
