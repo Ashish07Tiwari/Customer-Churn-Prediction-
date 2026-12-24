@@ -191,25 +191,25 @@ Enter customer information such as age, tenure, usage frequency, support calls, 
 
 After submitting the customer details, the application displays the predicted churn risk and probability.
 
-![Customer churn prediction result](screenshots/02-prediction-result.webp)
+![Customer churn prediction result](02-prediction-result.webp)
 
 ### 3. Explainable AI — SHAP Feature Impact
 
 The SHAP chart visualizes the contribution of the top features to the prediction. Positive and negative contributions indicate the direction in which a feature moves the model output.
 
-![SHAP feature impact chart](screenshots/03-shap-feature-impact.webp)
+![SHAP feature impact chart](03-shap-feature-impact.webp)
 
 ### 4. Detailed SHAP Explanations
 
 The detailed explanation section describes individual feature values and their corresponding SHAP contributions in a human-readable format.
 
-![Detailed SHAP explanations](screenshots/04-shap-detailed-explanations.webp)
+![Detailed SHAP explanations](04-shap-detailed-explanations.webp)
 
 ### 5. Detailed Explanations — Continued
 
 Additional feature-level explanations help users inspect the factors that influenced the prediction.
 
-![Additional SHAP explanations](screenshots/05-shap-detailed-explanations-continued.webp)
+![Additional SHAP explanations](05-shap-detailed-explanations-continued.webp)
 
 ---
 
@@ -384,5 +384,3 @@ This project is intended for learning, experimentation, and demonstration of a d
 - Project Repository: [Customer Churn Prediction](https://github.com/Ashish07Tiwari/Customer-Churn-Prediction-)
 
 ---
-
-If you find this project useful, consider giving the repository a ⭐.
